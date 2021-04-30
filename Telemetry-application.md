@@ -1,1 +1,1 @@
-# Telemetry application
+This is a Windows desktop application that you can analyze offline or live data.
